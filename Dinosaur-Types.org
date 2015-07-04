@@ -10,12 +10,17 @@ The dinosaur level increases every *240/220/200/180* seconds.
 The dinosaur anger increases every *90/80/70/60* seconds.  
 Remember: The difficulties are *easy/medium/hard/jurassic*.
 
-|one|two|three|
-|---+---+-----|
-|four|five|six|
+***
 
-*** Level 1
+*** Level 1 (Sample Data)
 
-|Name|Category|Attack(DPS)|Armour(Type)|Movespeed|Bounty|
+|Name|Category|Attack(DPS)|Armour(Type)|Movespeed|Sight(Aggro)|Bounty|
 |----+--------+-----------+------------+---------+------|
-|Baby Raptor|Agile|x(x)|y(y)|123|9-9|
+|Baby Raptor|Agile|5-7(8)|1(light)|300|600/500(700)|3-4|
+|Stegasaurus|Tanky|9-10(7)|2(medium)|270|450/400(600)|4-5|
+|Bat|Flying|4-5(5)|0(light)|310|400/700(600)|2-3|
+|Flies|Pesky|2-2(0.5)|-|240|500/500(500)|1-2|
+
+*** Level 2
+|Name|Category|Attack(DPS)|Armour(Type)|Movespeed|Sight(Aggro)|Bounty|
+|----+--------+-----------+------------+---------+------|
