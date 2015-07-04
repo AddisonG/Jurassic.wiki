@@ -3,9 +3,9 @@ Welcome to the Jurassic wiki.
 Here, the mechanics of the game are laid out so that anyone can critique or study them.
 
 ## DINOSAURS
-##### [Dinosaur Types](https://github.com/AddisonG/Jurassic/wiki)
-##### [Dinosaur Mechanics](https://github.com/AddisonG/Jurassic/wiki)
-##### [Roaming Dinosaurs](https://github.com/AddisonG/Jurassic/wiki)
+##### [Dinosaur Types](https://github.com/AddisonG/Jurassic/wiki/Dinosaur-Types)
+##### [Dinosaur Mechanics](https://github.com/AddisonG/Jurassic/wiki/Dinosaur-Mechanics)
+##### [Roaming Dinosaurs](https://github.com/AddisonG/Jurassic/wiki/Roaming-Dinosaurs)
 
 ***
 ## SURVIVORS
