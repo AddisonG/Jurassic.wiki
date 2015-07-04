@@ -1,0 +1,21 @@
+There are dozens of dinosaurs and other creatures that survivors may encounter, all of which are assigned a level, with the exception of [[https://github.com/AddisonG/Jurassic/wiki][Roaming Dinosaurs]]. These generally fall into one of five categories:
+- *Tanky dinosaurs.* Capable of taking lots of damage, but usually slow.
+- *Agile dinosaurs.* Quick on their feet, but weak. May travel in packs.
+- *Flying creatures.* Pesky bats, pterodactyls, and other gliding reptiles.
+- *Ranged creatures.* These are less common, but very threatening.
+- *Pesky creatures.* Swarms of insects, giant bugs and the like.
+
+The level of dinosaurs that are able to spawn is dependant on difficulty, and on time passed.  
+The dinosaur level increases every *240/220/200/180* seconds.  
+The dinosaur anger increases every *90/80/70/60* seconds.  
+Remember: The difficulties are *easy/medium/hard/jurassic*.
+
+|one|two|three|
+|---+---+-----|
+|four|five|six|
+
+*** Level 1
+
+|Name|Category|Attack(DPS)|Armour(Type)|Movespeed|Bounty|
+|----+--------+-----------+------------+---------+------|
+|Baby Raptor|Agile|x(x)|y(y)|123|9-9|
