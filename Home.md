@@ -3,7 +3,7 @@ Welcome to the Jurassic wiki.
 Here, the mechanics of the game are laid out so that anyone can critique or study them.
 
 ## SURVIVORS
-##### [Survivor Overview](https://github.com/AddisonG/Jurassic/wiki/Survivors-Guide)
+##### [Survivor Guide](https://github.com/AddisonG/Jurassic/wiki/Survivors-Guide)
 ##### [Survivor Classes](https://github.com/AddisonG/Jurassic/wiki/Survivors)
 ##### [Buildings](https://github.com/AddisonG/Jurassic/wiki/Buildings)
 ##### [Strategies](https://github.com/AddisonG/Jurassic/wiki/Strategies)
