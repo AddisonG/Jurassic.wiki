@@ -6,9 +6,10 @@ Once a base location is decided upon, you'll typically want to set up a tent, bu
 
 Either way, it's likely that you'll need some electric fences, or barricades at the least, so place them in the choke-points of your base, and start thinking about how you'll take care of bigger dinosaurs:
 
-Will you train as a Biologist, and fight with your bare hands alongside tamed dinosaurs, living off the land?  
-Will you study to become an Engineer, and rely on powerful defences and advanced technology to keep you alive?  
-Will you embrace the life of a Poacher, setting up traps and wielding weapons to defend your territory?  
-Will you walk the path of a Mechanic, and employ the power of machines to overcome beasts?
+Will you train as a [Biologist](https://github.com/AddisonG/Jurassic/wiki/Biologist), and fight with your bare hands alongside tamed dinosaurs, living off the land?  
+Will you study to become an [Engineer](https://github.com/AddisonG/Jurassic/wiki/Engineer), and rely on powerful defences and advanced technology to keep you alive?  
+Will you walk the path of a [Mechanic](https://github.com/AddisonG/Jurassic/wiki/Mechanic), and employ the power of machines to overcome beasts?  
+Will you embrace the life of a [Poacher](https://github.com/AddisonG/Jurassic/wiki/Poacher), setting up traps and wielding weapons to defend your territory?
+
 
 The choice is yours.
